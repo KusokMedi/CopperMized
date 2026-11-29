@@ -17,7 +17,7 @@ CopperMized is a lightweight Fabric client-side Minecraft modpack focused on per
 
 - Do not invent mods, versions, links, or test results. Derive the mod list from `modrinth.index.json` inside the `.mrpack`.
 - Do not store `.jar` files in Git.
-- Do not edit or replace the existing `.mrpack` unless explicitly asked.
+- Do not edit or replace the existing `.mrpack` unless explicitly asked. The user builds/exports the `.mrpack` manually.
 - Documentation is written in English.
 - Commit messages follow Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`, ...).
 - License choice is pending; do not finalize or overwrite `LICENSE` without user confirmation.

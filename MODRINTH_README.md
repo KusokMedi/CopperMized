@@ -4,6 +4,8 @@
 
 It combines carefully selected client-side mods, useful tweaks, and visual improvements to make your gameplay smoother, more comfortable, and more enjoyable — without straying too far from the original Minecraft experience.
 
+This Minecraft modpack primarily made for Russian players. Other languages are supported, but some settings may need manual adjustment.
+
 ## Features
 
 - Performance and FPS optimizations

@@ -7,13 +7,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1] - 2026-11-29
+
 ### Added
 
-- Initial project infrastructure and documentation.
-- Repository structure for documentation, issue tracking, and GitHub Actions.
-- Validation script for Modrinth `.mrpack` files.
-- Included mod list generated from `CopperMized 26.3.mrpack`.
-- Initial modpack artifact `CopperMized 26.3.mrpack`.
+- New mods: Accurate Block Placement Reborn, AnimatedDoors, Cool Rain, Gamma Utils, Held Item Info, Immersive Panoramas, Inventory HUD+, Inventory Particles, ItemPhysic Lite (+ config lib), MossyLib, No Report Button, OneConfig, PolyCompose, and Sprint After Death.
+- New resource packs: `CTM-Overhaul-V_6.0-Pre1.zip` and `VisibleOres26.1.zip`.
+- New default configs and overrides for added mods/features (including Immersive Panoramas, FancyMenu, AuthMe, Gamma Utils, and related client settings).
+
+### Changed
+
+- Bumped modpack version to `1.1` and refreshed `CopperMized 26.3.mrpack`.
+- Updated existing mods/libraries, including Sodium, Sodium Extra, Reese's Sodium Options, Lithium, Fabric API, Flashback, FancyMenu, Cloth Config, Entity Culling, Sound Physics Remastered, ViaFabricPlus, wWaypoints, Zoomify, BetterStats/TCDCommons, and others.
+- Updated `INCLUDED-MODS.md` from the new `modrinth.index.json`.
+- Updated `MODRINTH_README.md` to clarify Russian-player focus and manual language adjustment note.
+- Updated repository `AGENTS.md` to note that the `.mrpack` is built/exported manually by the user.
+
+### Removed
+
+- Removed incompatible/problematic mods: `ExploitPreventer` and `flashback-extras`.
+- Removed `Icon Branding Remover - For 1.8-1.21.8.zip` resource pack.
+- Removed user-specific/local data from the artifact (e.g. waypoint data, download logs, autoupdate state, and local FancyMenu/voice chat cache data).
 
 ## [1.0.1] - 2026-11-16
 
