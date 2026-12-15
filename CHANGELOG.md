@@ -20,7 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Immersive Panoramas 1.2 stores the bundled GridMC panorama in `immersivepanoramas/` instead of `config/immersivepanoramas/` and adds `config/immersivepanoramas.json`.
 - Updated the bundled `snappy_blocks` override to `0.0.88`.
 - Regenerated `INCLUDED-MODS.md` and refreshed the file names in `CREDITS.md` from the new `modrinth.index.json`.
-- Repository checks now compile `scripts/check_userdata.py` and scan the artifact for user data on every push.
+- CI now compiles `scripts/check_userdata.py` and scans changed `.mrpack` files for user data.
 
 ### Removed
 

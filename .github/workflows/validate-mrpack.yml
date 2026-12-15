@@ -5,10 +5,12 @@ on:
     paths:
       - "*.mrpack"
       - "scripts/validate_mrpack.py"
+      - "scripts/check_userdata.py"
   pull_request:
     paths:
       - "*.mrpack"
       - "scripts/validate_mrpack.py"
+      - "scripts/check_userdata.py"
 
 jobs:
   validate-mrpack:
@@ -19,3 +21,6 @@ jobs:
 
       - name: Validate .mrpack files
         run: python3 scripts/validate_mrpack.py
+
+      - name: Check .mrpack files for user data
+        run: python3 scripts/check_userdata.py
