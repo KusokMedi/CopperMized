@@ -20,6 +20,7 @@ CopperMized is a lightweight Fabric client-side Minecraft modpack focused on per
 - Do not store `.jar` files in Git.
 - Do not edit or replace the existing `.mrpack` unless explicitly asked. The maintainer always exports the `.mrpack` manually; never export, replace, or regenerate the artifact on your own initiative.
 - Delete user data from `minecraft/` in the PrismLauncher instance before every export (list below). Delete only user data: keep `immersivepanoramas/` (pack panorama), game settings (`options.txt`, default `config/` files, `icon.png`, `data/`), and `servers.dat`/`servers.dat_old` (official GridMC server).
+- Do not mention user-data cleanup in `CHANGELOG.md` or other release notes: removing personal files from the instance before an export is routine maintenance, not a modpack change.
 - After every export, run `python3 scripts/check_userdata.py "<archive>"` and do not publish an artifact with findings.
 - Documentation is written in English.
 - Commit messages follow Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`, ...).
