@@ -7,6 +7,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2] - 2026-12-15
+
+### Added
+
+- `scripts/check_userdata.py`, which scans an exported `.mrpack` for leftover user data: logs, waypoints, FancyMenu buddy data, device fingerprints, telemetry IDs, voice chat caches, and absolute paths or identifiers inside config files.
+
+### Changed
+
+- Bumped modpack version to `1.2` and refreshed `CopperMized 26.3.mrpack`.
+- Updated 39 mods to their latest 26.3-compatible releases: Accurate Block Placement Reborn, Axiom, BadOptimizations, Better Statistics Screen (+ TCDCommons API), Chat Animation, Cloth Config API, Consumable Optimizer, Drippy Loading Screen, Entity Culling, Fabric API, Fabric Language Kotlin, FancyMenu, Fast IP Ping, Flashback Turbo, Gamma Utils, ImmediatelyFast, Immersive Panoramas, Inventory Particles, ItemPhysic Lite Config, LambDynamicLights, Lithium, Mod Menu, ModernFix, MossyLib, Not Enough Animations, OneConfig, PolyCompose, Reese's Sodium Options, Simple Voice Chat, Sodium, Sodium Extra, Sound Physics Remastered, SpiffyHUD, Tick Sync, ViaFabricPlus, WalksyLib, YetAnotherConfigLib (YACL), and Zoomify.
+- Immersive Panoramas 1.2 stores the bundled GridMC panorama in `immersivepanoramas/` instead of `config/immersivepanoramas/` and adds `config/immersivepanoramas.json`.
+- Updated the bundled `snappy_blocks` override to `0.0.88`.
+- Regenerated `INCLUDED-MODS.md` and refreshed the file names in `CREDITS.md` from the new `modrinth.index.json`.
+- Repository checks now compile `scripts/check_userdata.py` and scan the artifact for user data on every push.
+
+### Removed
+
+- Removed the remaining user data from the artifact: `fancymenu_data/`, `config/voicechat/`, `config/sodium-fingerprint.json`, `config/flashbackturbo_telemetry.json`, `config/axiom/imgui.ini`, `config/flashback/imgui.ini`, `config/resourceful-config-web.json`, and leftover configs of mods that are no longer included (`ExploitPreventer.json`, `flashback-extras.json`, `midnightlib.json`).
+- Cleared personal values in `config/flashback/flashback.json` (`internal.recentReplays`) and `config/sounds/chat.json` (`mentionKeywords`) while keeping the pack settings.
+
 ## [1.1] - 2026-11-29
 
 ### Added

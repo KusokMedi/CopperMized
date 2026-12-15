@@ -24,8 +24,9 @@ The repository contains the assembled artifact `CopperMized 26.3.mrpack`. Source
 
 ## Release process (planned)
 
-1. Validate the `.mrpack` with `scripts/validate_mrpack.py`.
-2. Attach the `.mrpack` to a GitHub Release.
-3. Publish the same artifact to Modrinth manually or through a future workflow.
+1. Export the pack with user data excluded (see `docs/DEVELOPMENT.md`) and check it with `scripts/check_userdata.py`.
+2. Validate the `.mrpack` with `scripts/validate_mrpack.py`.
+3. Attach the `.mrpack` to a GitHub Release.
+4. Publish the same artifact to Modrinth manually or through a future workflow.
 
 Do not publish untested or incomplete artifacts.

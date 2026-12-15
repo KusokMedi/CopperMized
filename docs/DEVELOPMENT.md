@@ -29,6 +29,41 @@ The script checks that:
 - every file entry has a unique path, download URLs, hashes, and file size;
 - the declared file count matches the number of entries.
 
+## Exporting from PrismLauncher
+
+The maintainer exports the `.mrpack` manually from the PrismLauncher instance with **Export → Modrinth pack**. Prism resolves mods and resource packs through Modrinth and puts every other instance file into `overrides/`, including logs, caches and personal data.
+
+### Cleaning user data before an export
+
+Delete these paths from `minecraft/` before exporting. They are recreated by the game or mods on the next launch, so check them again before every export:
+
+- `command_history.txt`, `.autoupdate/`, `downloads/`;
+- `fancymenu_data/`, `wwaypoints/`, `oneconfig/`;
+- `config/sodium-fingerprint.json`, `config/flashbackturbo_telemetry.json`;
+- `config/axiom/imgui.ini`, `config/axiom/.axiom.json.backup`, `config/flashback/imgui.ini`;
+- `config/voicechat/`;
+- `config/resourceful-config-web.json`;
+- `config/ExploitPreventer.json`, `config/flashback-extras.json`, `config/midnightlib.json` (configs of removed mods);
+- user content folders: `saves/`, `screenshots/`, `shaderpacks/`, `texturepacks/`, `coremods/`, `server-resource-packs/`, `spiffy_instance_data/`.
+
+In personal config files, clear the personal values but keep the pack settings:
+
+- `config/flashback/flashback.json` — `internal.recentReplays` must be an empty array;
+- `config/sounds/chat.json` — `mentionKeywords` must be an empty array;
+- `options.txt` — `lastServer` and `soundDevice` must be empty.
+
+Never delete pack content: `immersivepanoramas/` (custom panorama of the official server), `options.txt` and the default `config/` files, `icon.png`, `data/`, and `servers.dat`/`servers.dat_old` (they advertise the official GridMC server). Prism excludes `logs/`, `crash-reports/`, `.cache/`, `.fabric/`, and `.quilt/` automatically.
+
+### Verifying the artifact
+
+After exporting, scan the archive before committing or publishing it:
+
+```bash
+python3 scripts/check_userdata.py "CopperMized 26.3.mrpack"
+```
+
+The script reports user-data paths (logs, waypoints, FancyMenu buddy data, device fingerprints, telemetry IDs, voice chat caches) and absolute paths or identifiers inside config files. With `--fix` it rewrites the archive, keeps a `.bak` copy next to it, and clears known offenders such as personal chat mention keywords.
+
 ## Updating the included mod list
 
 `INCLUDED-MODS.md` is generated from `modrinth.index.json`. Regenerate it whenever the modpack contents change. Do not edit the list by hand unless the artifact itself has changed.
