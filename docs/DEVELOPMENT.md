@@ -44,6 +44,7 @@ Delete these paths from `minecraft/` before exporting. They are recreated by the
 - `config/voicechat/`;
 - `config/resourceful-config-web.json`;
 - `config/ExploitPreventer.json`, `config/flashback-extras.json`, `config/midnightlib.json` (configs of removed mods);
+- `modflared/bin/` (downloaded `cloudflared` binary);
 - user content folders: `saves/`, `screenshots/`, `shaderpacks/`, `texturepacks/`, `coremods/`, `server-resource-packs/`, `spiffy_instance_data/`.
 
 In personal config files, clear the personal values but keep the pack settings:
@@ -52,7 +53,7 @@ In personal config files, clear the personal values but keep the pack settings:
 - `config/sounds/chat.json` — `mentionKeywords` must be an empty array;
 - `options.txt` — `lastServer` and `soundDevice` must be empty.
 
-Never delete pack content: `immersivepanoramas/` (custom panorama of the official server), `options.txt` and the default `config/` files, `icon.png`, `data/`, and `servers.dat`/`servers.dat_old` (they advertise the official GridMC server). Prism excludes `logs/`, `crash-reports/`, `.cache/`, `.fabric/`, and `.quilt/` automatically.
+Never delete pack content: `immersivepanoramas/` (custom panorama of the official server), `modflared/forced_tunnels.json` (Modflared tunnel host for `mc.kusokmedi.com`), `options.txt` and the default `config/` files, `icon.png`, `data/`, and `servers.dat`/`servers.dat_old` (they advertise the official GridMC server and the second server `GridMC (proxy II)` / `mc.kusokmedi.com`). Prism excludes `logs/`, `crash-reports/`, `.cache/`, `.fabric/`, and `.quilt/` automatically.
 
 ### Verifying the artifact
 

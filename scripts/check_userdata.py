@@ -35,6 +35,7 @@ USER_DATA_PREFIXES = (
     "overrides/downloads/",
     "overrides/fancymenu_data/",
     "overrides/logs/",
+    "overrides/modflared/bin/",
     "overrides/oneconfig/",
     "overrides/saves/",
     "overrides/screenshots/",
