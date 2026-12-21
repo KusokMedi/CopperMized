@@ -4,13 +4,13 @@ This list is generated from the mod list declared in `CopperMized 26.3.mrpack` (
 
 Minecraft: `26.3`  
 Fabric Loader: `0.20.1`  
-Total entries: 103 (90 mods, 13 resource packs)
+Total entries: 108 (95 mods, 13 resource packs)
 
 ## Mods
 
 | # | File | Environment | Download |
 |---:|---|---|---|
-| 1 | `AccurateBlockPlacement-Reborn-1.4.10+mc-26.3-26.4.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/kzwxhsjp/versions/4FVvgJrm/AccurateBlockPlacement-Reborn-1.4.10%2Bmc-26.3-26.4.jar) |
+| 1 | `AccurateBlockPlacement-Reborn-1.4.11+mc-26.3-26.4.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/kzwxhsjp/versions/aYoFUNfX/AccurateBlockPlacement-Reborn-1.4.11%2Bmc-26.3-26.4.jar) |
 | 2 | `AnimatedDoors-2.0.2.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/EuloLapn/versions/eT2QJyfc/AnimatedDoors-2.0.2.jar) |
 | 3 | `Axiom-6.2.1-for-MC26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/N6n5dqoA/versions/B3UTri0l/Axiom-6.2.1-for-MC26.3.jar) |
 | 4 | `BadOptimizations-3.0.2-26.1-4.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/g96Z4WVZ/versions/Yvs8Kmgr/BadOptimizations-3.0.2-26.1-4.jar) |
@@ -20,86 +20,91 @@ Total entries: 103 (90 mods, 13 resource packs)
 | 8 | `Flashback-0.50.0-for-MC26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/4das1Fjq/versions/U1mfuj15/Flashback-0.50.0-for-MC26.3.jar) |
 | 9 | `Gamma-Utils-Fabric-3.2.3+mc26.4.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/wdLuzzEP/versions/23ioFWTR/Gamma-Utils-Fabric-3.2.3%2Bmc26.4.jar) |
 | 10 | `ImmediatelyFast-Fabric-1.17.2+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/5ZwdcRci/versions/T5V2fmpY/ImmediatelyFast-Fabric-1.17.2%2B26.3.jar) |
-| 11 | `InventoryParticles-5.0.0+26.3+fabric.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/XYnKrsxH/versions/kqDjoG64/InventoryParticles-5.0.0%2B26.3%2Bfabric.jar) |
+| 11 | `InventoryParticles-5.1.0+26.3+fabric.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/XYnKrsxH/versions/PZcbk74r/InventoryParticles-5.1.0%2B26.3%2Bfabric.jar) |
 | 12 | `ItemPhysicLite_FABRIC_v1.6.13_mc26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/OuyCgP8t/versions/1olTsx7b/ItemPhysicLite_FABRIC_v1.6.13_mc26.3.jar) |
 | 13 | `Jade-mc26.3-Fabric-26.3.5.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/nvQzSEkH/versions/71CTWqdE/Jade-mc26.3-Fabric-26.3.5.jar) |
-| 14 | `MossyLib-2.1.0+26.3+fabric.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/ffLDUGbm/versions/q3Ih0SOY/MossyLib-2.1.0%2B26.3%2Bfabric.jar) |
+| 14 | `MossyLib-2.2.0+26.3+fabric.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/ffLDUGbm/versions/DhdgvpHH/MossyLib-2.2.0%2B26.3%2Bfabric.jar) |
 | 15 | `MouseTweaks-fabric-mc26.3-2.31.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/aC3cM3Vq/versions/LeMuMhLv/MouseTweaks-fabric-mc26.3-2.31.jar) |
 | 16 | `NoChatReports-FABRIC-MC26.3-v2.21.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/qQyHxfxd/versions/e3GIS0Ep/NoChatReports-FABRIC-MC26.3-v2.21.3.jar) |
 | 17 | `NoChatRestrictions-Fabric-MC26.3-v1.4.0.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/z440MEwJ/versions/hVSRCMnN/NoChatRestrictions-Fabric-MC26.3-v1.4.0.jar) |
 | 18 | `NotEnoughKeybinds-4.3.0+mc26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/G8YAzc8W/versions/x8i5V0Uk/NotEnoughKeybinds-4.3.0%2Bmc26.3.jar) |
-| 19 | `OneConfig-26.3-fabric-1.11.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/AibBIVmj/versions/oVX2Kush/OneConfig-26.3-fabric-1.11.3.jar) |
-| 20 | `ScalableLux-fabric-mc26.3-0.3.0-alpha.0.7-all.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/Ps1zyz6x/versions/Rk0njkTn/ScalableLux-fabric-mc26.3-0.3.0-alpha.0.7-all.jar) |
-| 21 | `SmoothPlayerAnimations_Fabric_26.3_2.1.0.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/ZdlGpqTS/versions/F86g7aQe/SmoothPlayerAnimations_Fabric_26.3_2.1.0.jar) |
-| 22 | `Stfu-2.9.1-26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/Rg9WdvvR/versions/3QE150pC/Stfu-2.9.1-26.3.jar) |
-| 23 | `Tick Sync-2.2.1.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/in9EmnNp/versions/AZf2KONs/Tick%20Sync-2.2.1.jar) |
-| 24 | `ViaFabricPlus-5.1.5.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/rIC2XJV4/versions/ddMWr0Wr/ViaFabricPlus-5.1.5.jar) |
-| 25 | `WalksyLib-2.0.10+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/7P86n6Vg/versions/cwevvH8Y/WalksyLib-2.0.10%2B26.3.jar) |
-| 26 | `appleskin-fabric-mc26.3-3.0.10.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/EsAfCjCV/versions/PHjDtQay/appleskin-fabric-mc26.3-3.0.10.jar) |
-| 27 | `authme-fabric-9.3.0+26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/yjgIrBjZ/versions/IruchRZE/authme-fabric-9.3.0%2B26.3.jar) |
-| 28 | `better-selection-mc-1.9.1.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/xIpcAYJL/versions/5a2ogIKs/better-selection-mc-1.9.1.jar) |
-| 29 | `betterstats-5.10.0+fn-26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/n6PXGAoM/versions/ToZHtO1f/betterstats-5.10.0%2Bfn-26.3.jar) |
-| 30 | `boatiview-fabric-0.0.11-26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/BdKIyOLe/versions/IBhsOJlh/boatiview-fabric-0.0.11-26.3.jar) |
-| 31 | `chat_heads-1.3.3-fabric-26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/Wb5oqrBJ/versions/9O2ZSOkh/chat_heads-1.3.3-fabric-26.3.jar) |
-| 32 | `chatanimation-fabric-1.3.6+mc26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/DnNYdJsx/versions/UDkZRIuc/chatanimation-fabric-1.3.6%2Bmc26.3.jar) |
-| 33 | `cloth-config-fabric-26.3.172.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/9s6osm5g/versions/vlfDgGDj/cloth-config-fabric-26.3.172.jar) |
-| 34 | `continuity-3.0.1+26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/1IjD5062/versions/Jt2sCWTQ/continuity-3.0.1%2B26.3.jar) |
-| 35 | `coolrain-1.4.0-26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/iDyqnQLT/versions/K9R06E1l/coolrain-1.4.0-26.3.jar) |
-| 36 | `drippyloadingscreen_fabric_3.2.1_MC_26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/v3CYg2V9/versions/ztnBmnc7/drippyloadingscreen_fabric_3.2.1_MC_26.3.jar) |
-| 37 | `dynamiccrosshair-9.15+26.3-fabric.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/ZcR9weSm/versions/fs87t6jf/dynamiccrosshair-9.15%2B26.3-fabric.jar) |
-| 38 | `entityculling-fabric-1.12.3-mc26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/NNAgCjsB/versions/GhNW7PQ9/entityculling-fabric-1.12.3-mc26.3.jar) |
-| 39 | `fabric-api-0.169.4+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/P7dR8mSH/versions/wlxCP3za/fabric-api-0.169.4%2B26.3.jar) |
-| 40 | `fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar) |
-| 41 | `fancymenu_fabric_3.11.2_MC_26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/Wq5SjeWM/versions/xnOSA1R4/fancymenu_fabric_3.11.2_MC_26.3.jar) |
-| 42 | `fast-ip-ping-v1.0.13-mc26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/9mtu0sUO/versions/WdFuB5yN/fast-ip-ping-v1.0.13-mc26.3.jar) |
-| 43 | `fastquit-3.1.5+mc26.2.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/x1hIzbuY/versions/ZZ5dfboC/fastquit-3.1.5%2Bmc26.2.jar) |
-| 44 | `ferritecore-9.0.0-fabric.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar) |
-| 45 | `flashbackturbo-0.6.3+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/6o9zaNB9/versions/AXy7WHxM/flashbackturbo-0.6.3%2B26.3.jar) |
-| 46 | `freelook-1.4.4.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/g4pR0Fmy/versions/YT42PXTm/freelook-1.4.4.jar) |
-| 47 | `held-item-info-1.9.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/tEcWzCZz/versions/4rTrB3O6/held-item-info-1.9.3.jar) |
-| 48 | `immersivepanoramas-fabric-1.2-26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/U4f1Udr7/versions/QmajzYhN/immersivepanoramas-fabric-1.2-26.3.jar) |
-| 49 | `inventoryhud.fabric.26.3-3.4.37.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/Kp2uclYl/versions/9pX9Znqf/inventoryhud.fabric.26.3-3.4.37.jar) |
-| 50 | `itemphysicliteconfig-1.2.3+26.3-fabric.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/BngtDh26/versions/1ZypERbD/itemphysicliteconfig-1.2.3%2B26.3-fabric.jar) |
-| 51 | `konkrete_fabric_1.11.1_MC_26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/J81TRJWm/versions/pQLA2B54/konkrete_fabric_1.11.1_MC_26.3.jar) |
-| 52 | `lambdynamiclights-4.13.1+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/yBW8D80W/versions/psn1Sf1S/lambdynamiclights-4.13.1%2B26.3.jar) |
-| 53 | `language-reload-1.7.8+26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/uLbm7CG6/versions/QVn4cccd/language-reload-1.7.8%2B26.3.jar) |
-| 54 | `lithium-fabric-0.26.6+mc26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/gvQqBUqZ/versions/W9og9eYF/lithium-fabric-0.26.6%2Bmc26.3.jar) |
-| 55 | `melody_fabric_1.0.17_MC_26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/CVT4pFB2/versions/gjl2Yw81/melody_fabric_1.0.17_MC_26.3.jar) |
-| 56 | `modernfix-5.27.21-build.2.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/TjSm1wrD/versions/SNAb2xVu/modernfix-5.27.21-build.2.jar) |
-| 57 | `modmenu-21.0.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/mOgUt4GM/versions/l3vdx2pJ/modmenu-21.0.3.jar) |
-| 58 | `moreculling-fabric-26.3-1.9.2.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/51shyZVL/versions/loquqFkT/moreculling-fabric-26.3-1.9.2.jar) |
-| 59 | `mru-1.0.45+26.3-fabric.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/SNVQ2c0g/versions/22Tvjurn/mru-1.0.45%2B26.3-fabric.jar) |
-| 60 | `no-report-button-1.9.0-fabric.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/9WJeSpTH/versions/hqYgJxEA/no-report-button-1.9.0-fabric.jar) |
-| 61 | `no-resource-pack-warnings-1.5.0.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/6xKUDQcB/versions/1RaYV3Oy/no-resource-pack-warnings-1.5.0.jar) |
-| 62 | `no-telemetry-1.10.0.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/hg77g4Pw/versions/cBEkQM9c/no-telemetry-1.10.0.jar) |
-| 63 | `not-enough-buttons-fabric-1.0.4+26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/mZtLiKcn/versions/ZmmczCvX/not-enough-buttons-fabric-1.0.4%2B26.3.jar) |
-| 64 | `not-enough-fps-26.3-1.1.2.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/R2gvNqxX/versions/pPasRPJC/not-enough-fps-26.3-1.1.2.jar) |
-| 65 | `notenoughanimations-fabric-1.12.8-mc26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/MPCX6s5C/versions/U91Zwupb/notenoughanimations-fabric-1.12.8-mc26.3.jar) |
-| 66 | `notenoughcrashes-fabric-4.5.1+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/yM94ont6/versions/91o822EZ/notenoughcrashes-fabric-4.5.1%2B26.3.jar) |
-| 67 | `placeholder-api-3.2.0+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/eXts2L7r/versions/lXytLqWj/placeholder-api-3.2.0%2B26.3.jar) |
-| 68 | `polycompose-26.3-fabric-3.2.1.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/eHe8QhtD/versions/d102YAHU/polycompose-26.3-fabric-3.2.1.jar) |
-| 69 | `quick-pack-fabric-1.5.2+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/pSISfJ4O/versions/yxxSBFPA/quick-pack-fabric-1.5.2%2B26.3.jar) |
-| 70 | `reeses-sodium-options-fabric-2.2.9+mc26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/Bh37bMuy/versions/4J9doNaF/reeses-sodium-options-fabric-2.2.9%2Bmc26.3.jar) |
-| 71 | `resourcepackchecker-fabric-1.2.2+26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/fCpuZIcM/versions/MIlOIpGV/resourcepackchecker-fabric-1.2.2%2B26.3.jar) |
-| 72 | `screenshotgallery-fabric-2.1.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/IhVCYgCW/versions/Kt0Rt2vI/screenshotgallery-fabric-2.1.jar) |
-| 73 | `selfnametag-1.0.0+mc26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/b1BQdN7H/versions/MRPkEjL9/selfnametag-1.0.0%2Bmc26.3.jar) |
-| 74 | `serverpingerfixer+26.1-1.1.1.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/iqK5uv72/versions/S5jb0bIg/serverpingerfixer%2B26.1-1.1.1.jar) |
-| 75 | `shulkerboxtooltip-fabric-5.4.3+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/2M01OLQq/versions/60krd8u8/shulkerboxtooltip-fabric-5.4.3%2B26.3.jar) |
-| 76 | `smoothhud-1.3.2-26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/wZNh7SDS/versions/Myk2y9jC/smoothhud-1.3.2-26.3.jar) |
-| 77 | `smoothscroll-3.0.2.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/CllP7wW0/versions/fE9IISvs/smoothscroll-3.0.2.jar) |
-| 78 | `smoothswapping-0.9.11-26.3-fabric.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/ydZic5r4/versions/TYYQn5Mn/smoothswapping-0.9.11-26.3-fabric.jar) |
-| 79 | `smoothtexturefix-1.0.0+26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/ktA2SFDe/versions/Fc5xQ6BL/smoothtexturefix-1.0.0%2B26.3.jar) |
-| 80 | `sodium-extra-fabric-0.9.7+mc26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/PtjYWJkn/versions/x7dhlTg5/sodium-extra-fabric-0.9.7%2Bmc26.3.jar) |
-| 81 | `sodium-fabric-0.9.4+mc26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar) |
-| 82 | `sound-physics-remastered-fabric-1.5.5+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/qyVF9oeo/versions/JETFdFk8/sound-physics-remastered-fabric-1.5.5%2B26.3.jar) |
-| 83 | `sounds-2.6.0+26.3-fabric.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/ZouiUX7t/versions/QCFPBvDa/sounds-2.6.0%2B26.3-fabric.jar) |
-| 84 | `spiffyhud_fabric_3.2.0_MC_26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/wtOPHICQ/versions/CJFJkfq4/spiffyhud_fabric_3.2.0_MC_26.3.jar) |
-| 85 | `sprint-after-death-1.0.2.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/Ny7u54yS/versions/cwOGLLSK/sprint-after-death-1.0.2.jar) |
-| 86 | `tcdcommons-5.10.0+fn-26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/Eldc1g37/versions/Ux3EBNKE/tcdcommons-5.10.0%2Bfn-26.3.jar) |
-| 87 | `voicechat-fabric-2.6.28+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/9eGKb6K1/versions/6mgv79ZZ/voicechat-fabric-2.6.28%2B26.3.jar) |
-| 88 | `wWaypoints 0.9.1 Fabric 26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/eQke7g17/versions/pBrcJcG2/wWaypoints%200.9.1%20Fabric%2026.3.jar) |
-| 89 | `yet_another_config_lib_v3-3.9.12+26.3-fabric.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/1eAoo2KR/versions/GAdyZJj9/yet_another_config_lib_v3-3.9.12%2B26.3-fabric.jar) |
-| 90 | `zoomify-2.17.2+mc26.3-universal.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/w7ThoJFB/versions/TmQ26dl5/zoomify-2.17.2%2Bmc26.3-universal.jar) |
+| 19 | `OneConfig-26.3-fabric-1.12.1.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/AibBIVmj/versions/y0mXP4fT/OneConfig-26.3-fabric-1.12.1.jar) |
+| 20 | `PatPat-1.3.2+26.3+fabric.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/dw7LChq9/versions/WVRk2pJA/PatPat-1.3.2%2B26.3%2Bfabric.jar) |
+| 21 | `ScalableLux-fabric-mc26.3-0.3.0-alpha.0.7-all.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/Ps1zyz6x/versions/Rk0njkTn/ScalableLux-fabric-mc26.3-0.3.0-alpha.0.7-all.jar) |
+| 22 | `SmoothPlayerAnimations_Fabric_26.3_2.1.0.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/ZdlGpqTS/versions/F86g7aQe/SmoothPlayerAnimations_Fabric_26.3_2.1.0.jar) |
+| 23 | `Stfu-2.9.1-26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/Rg9WdvvR/versions/3QE150pC/Stfu-2.9.1-26.3.jar) |
+| 24 | `Tick Sync-2.2.1.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/in9EmnNp/versions/AZf2KONs/Tick%20Sync-2.2.1.jar) |
+| 25 | `ViaFabricPlus-5.1.5.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/rIC2XJV4/versions/ddMWr0Wr/ViaFabricPlus-5.1.5.jar) |
+| 26 | `WalksyLib-2.0.10+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/7P86n6Vg/versions/cwevvH8Y/WalksyLib-2.0.10%2B26.3.jar) |
+| 27 | `appleskin-fabric-mc26.3-3.0.10.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/EsAfCjCV/versions/PHjDtQay/appleskin-fabric-mc26.3-3.0.10.jar) |
+| 28 | `asphodel_api-1.4.5+26.3-fabric.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/ZLBHdIxU/versions/qbUNlHoj/asphodel_api-1.4.5%2B26.3-fabric.jar) |
+| 29 | `authme-fabric-9.3.0+26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/yjgIrBjZ/versions/IruchRZE/authme-fabric-9.3.0%2B26.3.jar) |
+| 30 | `better-selection-mc-1.9.1.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/xIpcAYJL/versions/5a2ogIKs/better-selection-mc-1.9.1.jar) |
+| 31 | `betterstats-5.10.0+fn-26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/n6PXGAoM/versions/ToZHtO1f/betterstats-5.10.0%2Bfn-26.3.jar) |
+| 32 | `boatiview-fabric-0.0.11-26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/BdKIyOLe/versions/IBhsOJlh/boatiview-fabric-0.0.11-26.3.jar) |
+| 33 | `chat_heads-1.3.3-fabric-26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/Wb5oqrBJ/versions/9O2ZSOkh/chat_heads-1.3.3-fabric-26.3.jar) |
+| 34 | `chatanimation-fabric-1.3.6+mc26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/DnNYdJsx/versions/UDkZRIuc/chatanimation-fabric-1.3.6%2Bmc26.3.jar) |
+| 35 | `clickthrough-plus-3.6.6+26.3-fabric.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/fJi8nm80/versions/9tiMUGtS/clickthrough-plus-3.6.6%2B26.3-fabric.jar) |
+| 36 | `cloth-config-fabric-26.3.172.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/9s6osm5g/versions/vlfDgGDj/cloth-config-fabric-26.3.172.jar) |
+| 37 | `continuity-3.0.1+26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/1IjD5062/versions/Jt2sCWTQ/continuity-3.0.1%2B26.3.jar) |
+| 38 | `coolrain-1.4.0-26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/iDyqnQLT/versions/K9R06E1l/coolrain-1.4.0-26.3.jar) |
+| 39 | `drippyloadingscreen_fabric_3.2.1_MC_26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/v3CYg2V9/versions/ztnBmnc7/drippyloadingscreen_fabric_3.2.1_MC_26.3.jar) |
+| 40 | `dynamiccrosshair-9.16+26.3-fabric.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/ZcR9weSm/versions/oy5hKW7R/dynamiccrosshair-9.16%2B26.3-fabric.jar) |
+| 41 | `entityculling-fabric-1.12.3-mc26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/NNAgCjsB/versions/GhNW7PQ9/entityculling-fabric-1.12.3-mc26.3.jar) |
+| 42 | `fabric-api-0.170.0+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/P7dR8mSH/versions/uim1dISX/fabric-api-0.170.0%2B26.3.jar) |
+| 43 | `fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar) |
+| 44 | `fancymenu_fabric_3.11.2_MC_26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/Wq5SjeWM/versions/xnOSA1R4/fancymenu_fabric_3.11.2_MC_26.3.jar) |
+| 45 | `fast-ip-ping-v1.0.13-mc26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/9mtu0sUO/versions/WdFuB5yN/fast-ip-ping-v1.0.13-mc26.3.jar) |
+| 46 | `fastquit-3.1.5+mc26.2.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/x1hIzbuY/versions/ZZ5dfboC/fastquit-3.1.5%2Bmc26.2.jar) |
+| 47 | `ferritecore-9.0.0-fabric.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar) |
+| 48 | `flashbackturbo-0.6.3+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/6o9zaNB9/versions/AXy7WHxM/flashbackturbo-0.6.3%2B26.3.jar) |
+| 49 | `freelook-1.4.4.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/g4pR0Fmy/versions/YT42PXTm/freelook-1.4.4.jar) |
+| 50 | `held-item-info-1.9.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/tEcWzCZz/versions/4rTrB3O6/held-item-info-1.9.3.jar) |
+| 51 | `immersivepanoramas-fabric-1.2-26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/U4f1Udr7/versions/QmajzYhN/immersivepanoramas-fabric-1.2-26.3.jar) |
+| 52 | `inventoryhud.fabric.26.3-3.4.37.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/Kp2uclYl/versions/9pX9Znqf/inventoryhud.fabric.26.3-3.4.37.jar) |
+| 53 | `itemphysicliteconfig-1.2.4+26.3-fabric.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/BngtDh26/versions/jpw6ICO8/itemphysicliteconfig-1.2.4%2B26.3-fabric.jar) |
+| 54 | `konkrete_fabric_1.11.1_MC_26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/J81TRJWm/versions/pQLA2B54/konkrete_fabric_1.11.1_MC_26.3.jar) |
+| 55 | `lambdynamiclights-4.13.1+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/yBW8D80W/versions/psn1Sf1S/lambdynamiclights-4.13.1%2B26.3.jar) |
+| 56 | `language-reload-1.7.8+26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/uLbm7CG6/versions/QVn4cccd/language-reload-1.7.8%2B26.3.jar) |
+| 57 | `lithium-fabric-0.26.6+mc26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/gvQqBUqZ/versions/W9og9eYF/lithium-fabric-0.26.6%2Bmc26.3.jar) |
+| 58 | `melody_fabric_1.0.17_MC_26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/CVT4pFB2/versions/gjl2Yw81/melody_fabric_1.0.17_MC_26.3.jar) |
+| 59 | `modernfix-5.27.21-build.2.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/TjSm1wrD/versions/SNAb2xVu/modernfix-5.27.21-build.2.jar) |
+| 60 | `modflared-1.8.0+release.180.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/uRHq6kbO/versions/eiDh02jV/modflared-1.8.0%2Brelease.180.jar) |
+| 61 | `modmenu-21.0.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/mOgUt4GM/versions/l3vdx2pJ/modmenu-21.0.3.jar) |
+| 62 | `moreculling-fabric-26.3-1.9.2.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/51shyZVL/versions/loquqFkT/moreculling-fabric-26.3-1.9.2.jar) |
+| 63 | `mru-1.0.45+26.3-fabric.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/SNVQ2c0g/versions/22Tvjurn/mru-1.0.45%2B26.3-fabric.jar) |
+| 64 | `no-report-button-1.9.0-fabric.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/9WJeSpTH/versions/hqYgJxEA/no-report-button-1.9.0-fabric.jar) |
+| 65 | `no-resource-pack-warnings-1.5.0.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/6xKUDQcB/versions/1RaYV3Oy/no-resource-pack-warnings-1.5.0.jar) |
+| 66 | `no-telemetry-1.10.0.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/hg77g4Pw/versions/cBEkQM9c/no-telemetry-1.10.0.jar) |
+| 67 | `not-enough-buttons-fabric-1.0.4+26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/mZtLiKcn/versions/ZmmczCvX/not-enough-buttons-fabric-1.0.4%2B26.3.jar) |
+| 68 | `not-enough-fps-26.3-1.1.2.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/R2gvNqxX/versions/pPasRPJC/not-enough-fps-26.3-1.1.2.jar) |
+| 69 | `notenoughanimations-fabric-1.12.8-mc26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/MPCX6s5C/versions/U91Zwupb/notenoughanimations-fabric-1.12.8-mc26.3.jar) |
+| 70 | `notenoughcrashes-fabric-4.5.1+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/yM94ont6/versions/91o822EZ/notenoughcrashes-fabric-4.5.1%2B26.3.jar) |
+| 71 | `online-patpat-1.3.3+26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/FMsQviGj/versions/3olSMVJp/online-patpat-1.3.3%2B26.3.jar) |
+| 72 | `placeholder-api-3.2.0+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/eXts2L7r/versions/lXytLqWj/placeholder-api-3.2.0%2B26.3.jar) |
+| 73 | `polycompose-26.3-fabric-3.2.2.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/eHe8QhtD/versions/zn5qkpFQ/polycompose-26.3-fabric-3.2.2.jar) |
+| 74 | `quick-pack-fabric-1.5.2+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/pSISfJ4O/versions/yxxSBFPA/quick-pack-fabric-1.5.2%2B26.3.jar) |
+| 75 | `reeses-sodium-options-fabric-2.2.9+mc26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/Bh37bMuy/versions/4J9doNaF/reeses-sodium-options-fabric-2.2.9%2Bmc26.3.jar) |
+| 76 | `resourcepackchecker-fabric-1.2.2+26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/fCpuZIcM/versions/MIlOIpGV/resourcepackchecker-fabric-1.2.2%2B26.3.jar) |
+| 77 | `screenshotgallery-fabric-2.1.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/IhVCYgCW/versions/Kt0Rt2vI/screenshotgallery-fabric-2.1.jar) |
+| 78 | `selfnametag-1.0.0+mc26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/b1BQdN7H/versions/MRPkEjL9/selfnametag-1.0.0%2Bmc26.3.jar) |
+| 79 | `serverpingerfixer+26.1-1.1.1.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/iqK5uv72/versions/S5jb0bIg/serverpingerfixer%2B26.1-1.1.1.jar) |
+| 80 | `shulkerboxtooltip-fabric-5.4.3+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/2M01OLQq/versions/60krd8u8/shulkerboxtooltip-fabric-5.4.3%2B26.3.jar) |
+| 81 | `smoothhud-1.3.2-26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/wZNh7SDS/versions/Myk2y9jC/smoothhud-1.3.2-26.3.jar) |
+| 82 | `smoothscroll-3.0.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/CllP7wW0/versions/4yALkmwU/smoothscroll-3.0.3.jar) |
+| 83 | `smoothswapping-0.9.11-26.3-fabric.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/ydZic5r4/versions/TYYQn5Mn/smoothswapping-0.9.11-26.3-fabric.jar) |
+| 84 | `smoothtexturefix-1.0.0+26.3.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/ktA2SFDe/versions/Fc5xQ6BL/smoothtexturefix-1.0.0%2B26.3.jar) |
+| 85 | `sodium-extra-fabric-0.9.7+mc26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/PtjYWJkn/versions/x7dhlTg5/sodium-extra-fabric-0.9.7%2Bmc26.3.jar) |
+| 86 | `sodium-fabric-0.9.4+mc26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar) |
+| 87 | `sound-physics-remastered-fabric-1.5.5+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/qyVF9oeo/versions/JETFdFk8/sound-physics-remastered-fabric-1.5.5%2B26.3.jar) |
+| 88 | `sounds-2.6.0+26.3-fabric.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/ZouiUX7t/versions/QCFPBvDa/sounds-2.6.0%2B26.3-fabric.jar) |
+| 89 | `spiffyhud_fabric_3.2.0_MC_26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/wtOPHICQ/versions/CJFJkfq4/spiffyhud_fabric_3.2.0_MC_26.3.jar) |
+| 90 | `sprint-after-death-1.0.2.jar` | client: required, server: unsupported | [download](https://cdn.modrinth.com/data/Ny7u54yS/versions/cwOGLLSK/sprint-after-death-1.0.2.jar) |
+| 91 | `tcdcommons-5.10.0+fn-26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/Eldc1g37/versions/Ux3EBNKE/tcdcommons-5.10.0%2Bfn-26.3.jar) |
+| 92 | `voicechat-fabric-2.6.28+26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/9eGKb6K1/versions/6mgv79ZZ/voicechat-fabric-2.6.28%2B26.3.jar) |
+| 93 | `wWaypoints 0.9.2 Fabric 26.3.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/eQke7g17/versions/cVN1XEui/wWaypoints%200.9.2%20Fabric%2026.3.jar) |
+| 94 | `yet_another_config_lib_v3-3.9.12+26.3-fabric.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/1eAoo2KR/versions/GAdyZJj9/yet_another_config_lib_v3-3.9.12%2B26.3-fabric.jar) |
+| 95 | `zoomify-2.17.2+mc26.3-universal.jar` | client: required, server: required | [download](https://cdn.modrinth.com/data/w7ThoJFB/versions/TmQ26dl5/zoomify-2.17.2%2Bmc26.3-universal.jar) |
 
 ## Resource Packs
 
@@ -118,3 +123,4 @@ Total entries: 103 (90 mods, 13 resource packs)
 | 11 | `Visible Shield Cooldown v2.0.zip` | client: required, server: required | [download](https://cdn.modrinth.com/data/oRTeQDkt/versions/9yXqkwLh/Visible%20Shield%20Cooldown%20v2.0.zip) |
 | 12 | `Visible.zip` | client: required, server: required | [download](https://cdn.modrinth.com/data/ekgBRG60/versions/9CZ88HAA/Visible.zip) |
 | 13 | `VisibleOres26.1.zip` | client: required, server: required | [download](https://cdn.modrinth.com/data/FsygnwFm/versions/vfRy9fBD/VisibleOres26.1.zip) |
+

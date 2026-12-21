@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3] - 2026-12-21
+
+### Added
+
+- New mods: Asphodel API, Clickthrough Plus, Modflared, Online PatPat, and PatPat.
+- Added default configs for the new mods (`config/asphodel_api.toml`, `config/clickthrough.toml`, `config/no-pat-pat.json`, `config/patpat/`) and `modflared/forced_tunnels.json` for the `mc.kusokmedi.com` tunnel host.
+- Added the `GridMC (proxy II)` server (`mc.kusokmedi.com`) to the bundled `servers.dat`/`servers.dat_old`.
+
+### Changed
+
+- Bumped modpack version to `1.3` and refreshed `CopperMized 26.3.mrpack`.
+- Updated 10 mods to their latest 26.3-compatible releases: Accurate Block Placement Reborn, Dynamic Crosshair, Fabric API, Inventory Particles, ItemPhysic Lite Config, MossyLib, OneConfig, PolyCompose, Smooth Scrolling, and wWaypoints.
+- Updated the bundled Immersive Panoramas capture to a `mc.kusokmedi.com` panorama.
+- Updated default keybinds and compatibility baselines/snapshots for the added mods.
+- Regenerated `INCLUDED-MODS.md` and updated `CREDITS.md` from the new `modrinth.index.json`.
+
 ## [1.2] - 2026-12-15
 
 ### Added
