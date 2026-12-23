@@ -18,6 +18,7 @@ If any information is missing or incorrect, please open an issue or pull request
 | Flashback (`Flashback-0.50.0-for-MC26.3.jar`) | Moulberry | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/flashback) · [Source](https://github.com/Moulberry/Flashback) |
 | Gamma Utils (Fullbright) (`Gamma-Utils-Fabric-3.2.3+mc26.4.jar`) | Sjouwer | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/gamma-utils) · [Source](https://github.com/Sjouwer/gamma-utils) · [Issues](https://github.com/Sjouwer/gamma-utils/issues) |
 | ImmediatelyFast (`ImmediatelyFast-Fabric-1.17.2+26.3.jar`) | RaphiMC | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/immediatelyfast) · [Source](https://github.com/RaphiMC/ImmediatelyFast) · [Issues](https://github.com/RaphiMC/ImmediatelyFast/issues) |
+| InvMove (`InvMove-0.9.6+26.3-Fabric.jar`) | PieKing1215 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/invmove) · [Source](https://github.com/PieKing1215/InvMove) · [Issues](https://github.com/PieKing1215/InvMove/issues) |
 | Inventory Particles (`InventoryParticles-5.1.0+26.3+fabric.jar`) | LopyMine, kovrik337 | CC-BY-ND-4.0 | [Modrinth](https://modrinth.com/mod/inventory-particles) · [Source](https://github.com/LopyMine/Inventory-Particles) · [Issues](https://github.com/LopyMine/Inventory-Particles/issues) |
 | ItemPhysic Lite (`ItemPhysicLite_FABRIC_v1.6.13_mc26.3.jar`) | creativemd | LGPL-2.1-only | [Modrinth](https://modrinth.com/mod/itemphysic-lite) · [Source](https://github.com/CreativeMD/ItemPhysicLite) · [Issues](https://github.com/CreativeMD/ItemPhysicLite/issues) |
 | Jade 🔍 (`Jade-mc26.3-Fabric-26.3.5.jar`) | Snownee | CC-BY-NC-SA-4.0 | [Modrinth](https://modrinth.com/mod/jade) · [Source](https://github.com/Snownee/Jade) · [Issues](https://github.com/Snownee/Jade/issues?q=is%3Aissue) |
@@ -35,7 +36,7 @@ If any information is missing or incorrect, please open an issue or pull request
 | ViaFabricPlus (`ViaFabricPlus-5.1.5.jar`) | florianreuth, RaphiMC, lowercasebtw, Exterminate | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/viafabricplus) · [Source](https://github.com/ViaVersion/ViaFabricPlus) · [Issues](https://github.com/ViaVersion/ViaFabricPlus/issues) |
 | WalksyLib (`WalksyLib-2.0.10+26.3.jar`) | Walksy | MIT | [Modrinth](https://modrinth.com/mod/walksylib) · [Source](https://github.com/Walksy/WalksyLib) · [Issues](https://github.com/Walksy/WalksyLib/issues) |
 | AppleSkin (`appleskin-fabric-mc26.3-3.0.10.jar`) | squeek502 | Unlicense | [Modrinth](https://modrinth.com/mod/appleskin) · [Source](https://github.com/squeek502/AppleSkin) · [Issues](https://github.com/squeek502/AppleSkin/issues) |
-| Asphodel API (`asphodel_api-1.4.5+26.3-fabric.jar`) | Cassian | MIT | [Modrinth](https://modrinth.com/mod/asphodel-api) · [Source](https://github.com/cassiancc/Asphodel-API) · [Issues](https://github.com/cassiancc/Asphodel-API/issues) |
+| Asphodel API (`asphodel_api-1.5.0+26.3-fabric.jar`) | Cassian | MIT | [Modrinth](https://modrinth.com/mod/asphodel-api) · [Source](https://github.com/cassiancc/Asphodel-API) · [Issues](https://github.com/cassiancc/Asphodel-API/issues) |
 | Auth Me (`authme-fabric-9.3.0+26.3.jar`) | axieum | MIT | [Modrinth](https://modrinth.com/mod/auth-me) · [Source](https://github.com/axieum/authme) · [Issues](https://github.com/axieum/authme/issues) |
 | Better Selection (`better-selection-mc-1.9.1.jar`) | MDLC01 | Unlicense | [Modrinth](https://modrinth.com/mod/better-selection) · [Source](https://github.com/MDLC01/better-selection-mc) · [Issues](https://github.com/MDLC01/better-selection-mc/issues) |
 | Better Statistics Screen (`betterstats-5.10.0+fn-26.3.jar`) | TheCSDev | LicenseRef-Better-Statistics-Screen-License | [Modrinth](https://modrinth.com/mod/better-stats) · [Source](https://thecsdev.com/fwd/betterstats-sources/) · [Issues](https://thecsdev.com/fwd/betterstats-issues/) |
@@ -85,11 +86,10 @@ If any information is missing or incorrect, please open an issue or pull request
 | Reese's Sodium Options (`reeses-sodium-options-fabric-2.2.9+mc26.3.jar`) | FlashyReese | MIT | [Modrinth](https://modrinth.com/mod/reeses-sodium-options) · [Source](https://github.com/FlashyReese/reeses-sodium-options) · [Issues](https://github.com/FlashyReese/reeses-sodium-options/issues) |
 | Server Resourcepack Checker (`resourcepackchecker-fabric-1.2.2+26.3.jar`) | henkelmax | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/server-resource-pack-checker) · [Source](https://github.com/henkelmax/server-resourcepack-checker) · [Issues](https://github.com/henkelmax/server-resourcepack-checker/issues) |
 | Screenshot Gallery (`screenshotgallery-fabric-2.1.jar`) | Hicham | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/screenshot-gallery) |
-| Self Nametag (`selfnametag-1.0.0+mc26.3.jar`) | Fix85 | MIT | [Modrinth](https://modrinth.com/mod/selfnametag) · [Source](https://github.com/Fix85/SelfNametag) · [Issues](https://github.com/Fix85/SelfNametag/issues) |
 | Server Pinger Fixer (`serverpingerfixer+26.1-1.1.1.jar`) | JustAlittleWolf | MIT | [Modrinth](https://modrinth.com/mod/serverpingerfixer) · [Source](https://github.com/JustAlittleWolf/ServerPingerFixer) · [Issues](https://github.com/JustAlittleWolf/ServerPingerFixer/issues) |
 | Shulker Box Tooltip (`shulkerboxtooltip-fabric-5.4.3+26.3.jar`) | MisterPeModder | MIT | [Modrinth](https://modrinth.com/mod/shulkerboxtooltip) · [Source](https://github.com/MisterPeModder/ShulkerBoxTooltip) · [Issues](https://github.com/MisterPeModder/ShulkerBoxTooltip/issues) |
 | SmoothHud (`smoothhud-1.3.2-26.3.jar`) | treegfx | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/smooth-hud) · [Source](https://github.com/treegfx2/smoothHud) · [Issues](https://github.com/treegfx2/smoothHud/issues) |
-| Smooth Scrolling (`smoothscroll-3.0.3.jar`) | SmajloSlovakian | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/smooth-scroll) · [Source](https://github.com/SmajloSlovakian/Minecraft-Smooth-Scrolling) · [Issues](https://github.com/SmajloSlovakian/Minecraft-Smooth-Scrolling/issues) |
+| Smooth Scrolling (`smoothscroll-3.0.5.jar`) | SmajloSlovakian | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/smooth-scroll) · [Source](https://github.com/SmajloSlovakian/Minecraft-Smooth-Scrolling) · [Issues](https://github.com/SmajloSlovakian/Minecraft-Smooth-Scrolling/issues) |
 | Smooth Swapping (`smoothswapping-0.9.11-26.3-fabric.jar`) | Schauweg, Riflusso | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/smooth-swapping) · [Source](https://github.com/Schauweg/Smooth-Swapping) · [Issues](https://github.com/Schauweg/Smooth-Swapping/issues) |
 | SmoothTextureFix (`smoothtexturefix-1.0.0+26.3.jar`) | PoeticRainbow | MIT | [Modrinth](https://modrinth.com/mod/smoothtexturefix) · [Source](https://github.com/PoeticRainbow/smoothtexturefix) · [Issues](https://github.com/PoeticRainbow/smoothtexturefix/issues) |
 | Sodium Extra (`sodium-extra-fabric-0.9.7+mc26.3.jar`) | FlashyReese | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/sodium-extra) · [Source](https://github.com/FlashyReese/sodium-extra-fabric) · [Issues](https://github.com/FlashyReese/sodium-extra-fabric/issues) |
@@ -121,6 +121,7 @@ If any information is missing or incorrect, please open an issue or pull request
 | Visible Shield Cooldown (`Visible Shield Cooldown v2.0.zip`) | Bluebird | CC-BY-ND-4.0 | [Modrinth](https://modrinth.com/resourcepack/visible-shield-cooldown-rp) |
 | Visible (`Visible.zip`) | Evokiry | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/resourcepack/visible) |
 | Visible Ores (`VisibleOres26.1.zip`) | wBart | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/resourcepack/visible-ores) · [Issues](https://forms.gle/jJZW4Wxy1kCZSmbu5) |
+| Enhanced Boss Bars (`[1.6] Enhanced Boss Bars.zip`) | Naku | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/resourcepack/enhanced-boss-bars) |
 
 ## Bundled Override Mods
 
@@ -128,4 +129,4 @@ These mods are included as override JARs in the `.mrpack` and are not listed in 
 
 | Mod | Authors | License | Links |
 |---|---|---|---|
-| Snappy Blocks (`snappy_blocks-0.0.88-26.3-fabric.jar`) | Profet | LicenseRef-All-Rights-Reserved | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/snappy-blocks) · [Modrinth profile](https://modrinth.com/user/Profet) |
+| Snappy Blocks (`snappy_blocks-1.0.1-26.3-fabric.jar`) | Profet | LicenseRef-All-Rights-Reserved | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/snappy-blocks) · [Modrinth profile](https://modrinth.com/user/Profet) |

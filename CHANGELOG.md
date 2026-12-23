@@ -7,6 +7,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.4] - 2026-12-23
+
+### Added
+
+- New mod: InvMove.
+- New resource pack: `[1.6] Enhanced Boss Bars.zip`.
+- Added default InvMove configs (`config/invmove.json`, `config/invmove/`).
+
+### Changed
+
+- Bumped modpack version to `1.4` and refreshed `CopperMized 26.3.mrpack`.
+- Updated Asphodel API and Smooth Scrolling to their latest 26.3-compatible releases.
+- Updated the bundled `snappy_blocks` override to `1.0.1`.
+- Refreshed the bundled Immersive Panoramas capture for `mc.kusokmedi.com`.
+- Updated default keybinds and compatibility baselines/snapshots for the mod changes.
+- Regenerated `INCLUDED-MODS.md` and updated `CREDITS.md` from the new `modrinth.index.json`.
+
+### Removed
+
+- Removed the Self Nametag mod.
+
 ## [1.3] - 2026-12-21
 
 ### Added
